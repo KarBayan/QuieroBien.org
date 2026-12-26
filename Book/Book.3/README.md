@@ -10,5 +10,5 @@
 - [(45) QuieroBien.org](45._QuieroBien.org.md) -- 12/12/2026
 - [(46) Project Pickleball.co](46._Project_Pickleball.co.md) -- 12/19/2026
 - [(47) Falling in Love with Annotations](47._Falling_in_Love_with_Annotations.md) -- 12/25/2026
-- 
+
 [Back to The Book](../README.md)
