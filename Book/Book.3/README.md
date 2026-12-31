@@ -12,5 +12,6 @@
 - [(47) Falling in Love with Annotations](47._Falling_in_Love_with_Annotations.md) -- 12/25/2026
 - [(48) Why Annotated Art?](48._Healing.md) -- 12/28/2026
 - [(49) I'm sorry.:)](49._Sorry_Fathers.md) -- 12/30/2026
+- [(50) Annotated Art](50._Annotated_Art.md) -- 12/31/2026
 
 [Back to The Book](../README.md)
